@@ -121,6 +121,12 @@ Enhanced the provisioning workflow to automatically:
 
 ![Automated Bulk User Provisioning](./05-automated-bulk-user-provisioning.webp)
 
+### Bulk User Verification
+
+Verified that all five newly provisioned users
+were successfully created in Microsoft Entra ID.
+
+![Bulk User Verification](./06-bulk-user-verification.webp)
 
 ## 6. Final Verification
 
