@@ -107,6 +107,21 @@ During a membership assignment rerun, Azure returned duplicate object reference 
 
 A future automation improvement would be to check existing membership before attempting each assignment, making the workflow idempotent.
 
+## Automated Bulk User Provisioning
+
+Enhanced the provisioning workflow to automatically:
+
+- Discover the verified Entra ID tenant domain.
+- Generate unique, cryptographically random temporary passwords.
+- Create five additional test users.
+- Enforce password changes at first sign-in.
+- Report successful and failed provisioning attempts.
+
+### Verification
+
+![Automated Bulk User Provisioning](./05-automated-bulk-user-provisioning.webp)
+
+
 ## 6. Final Verification
 
 ```powershell
